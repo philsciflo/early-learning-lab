@@ -2763,6 +2763,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"sequence@workspace:games/sequence":
+  version: 0.0.0-use.local
+  resolution: "sequence@workspace:games/sequence"
+  dependencies:
+    phaser: "npm:^3.86.0"
+    terser: "npm:^5.31.0"
+    typescript: "npm:^5.4.5"
+    vite: "npm:^5.3.1"
+  languageName: unknown
+  linkType: soft
+
 "shebang-command@npm:^2.0.0":
   version: 2.0.0
   resolution: "shebang-command@npm:2.0.0"
